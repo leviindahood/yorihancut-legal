@@ -1,0 +1,833 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>개인정보처리방침 — 요리한컷 (Yori Han Cut)</title>
+<meta name="description" content="요리한컷(Yori Han Cut) 개인정보처리방침 전문 (한국어·English).">
+<meta name="theme-color" content="#3f6b52">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%233f6b52'/%3E%3Ctext x='32' y='44' font-size='34' font-family='sans-serif' font-weight='800' fill='%23ffffff' text-anchor='middle'%3E요%3C/text%3E%3C/svg%3E">
+<style>
+:root{
+  --bg:#faf7f2; --paper:#ffffff; --ink:#1f2933; --muted:#5c6773; --line:#e6dfd4;
+  --accent:#3f6b52; --accent-dark:#2f5340; --accent-soft:#e8f0ea; --warm:#c8693f;
+  --tbd-bg:#fff3cd; --tbd-ink:#7a5a00; --tbd-line:#e0b84a;
+  --radius:16px; --max:920px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Pretendard",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic","Segoe UI",sans-serif;font-size:17px;line-height:1.75;word-break:keep-all;overflow-wrap:anywhere}
+a{color:var(--accent-dark)}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
+header.site{position:sticky;top:0;z-index:10;background:rgba(250,247,242,.94);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:8px 16px;flex-wrap:wrap;padding:10px 0}
+.brand{display:inline-flex;align-items:center;gap:10px;font-weight:800;font-size:1.08rem;color:var(--ink);text-decoration:none;letter-spacing:-.01em}
+.brand-mark{width:36px;height:36px;border-radius:11px;background:var(--accent);color:#fff;display:grid;place-items:center;font-size:1.02rem;font-weight:800;flex:0 0 auto}
+nav.links{display:flex;flex-wrap:wrap;gap:4px}
+nav.links a{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;border-radius:10px;text-decoration:none;color:var(--muted);font-weight:600;font-size:.95rem}
+nav.links a:hover{background:var(--accent-soft);color:var(--accent-dark)}
+nav.links a[aria-current="page"]{color:var(--accent-dark);background:var(--accent-soft)}
+main{padding:0 0 8px}
+.doc-head{padding:26px 0 6px}
+.eyebrow{margin:0 0 6px;font-size:.82rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+.doc-head h1{margin:0;font-size:clamp(1.9rem,6vw,2.6rem);letter-spacing:-.03em;line-height:1.25}
+.doc-head .sub{margin:6px 0 0;color:var(--muted);font-weight:600}
+.doc-meta{display:flex;flex-wrap:wrap;gap:8px 10px;margin:14px 0 0;padding:0;list-style:none}
+.doc-meta li{background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-size:.84rem;color:var(--muted)}
+.doc-meta li strong{color:var(--ink)}
+.tbd-guide{margin:14px 0 0;padding:12px 14px;background:#fffaf0;border:1px solid var(--tbd-line);border-radius:12px;font-size:.9rem;color:#5a4400}
+.tbd{display:inline-block;background:var(--tbd-bg);color:var(--tbd-ink);border:1px solid var(--tbd-line);border-radius:999px;padding:0 8px;font-size:.78rem;font-weight:800;line-height:1.55;vertical-align:1px;white-space:nowrap}
+.toc{margin:20px 0 6px;background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:14px 16px}
+.toc h2{margin:0 0 8px;font-size:.95rem;color:var(--accent-dark)}
+.toc ol{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:4px}
+.toc a{display:inline-flex;align-items:center;min-height:38px;padding:0 10px;border-radius:9px;font-size:.88rem;color:var(--muted);text-decoration:none;font-weight:600}
+.toc a:hover{background:var(--accent-soft);color:var(--accent-dark)}
+section.art{margin:26px 0 0;scroll-margin-top:84px}
+section.art h2{font-size:1.32rem;letter-spacing:-.02em;line-height:1.4;margin:0 0 8px;padding-top:8px;scroll-margin-top:84px}
+section.art h3{font-size:1.08rem;margin:22px 0 8px;letter-spacing:-.01em;scroll-margin-top:84px}
+section.art p{margin:8px 0}
+ol.legal,ul.legal{margin:8px 0;padding-left:1.35em}
+ol.legal li,ul.legal li{margin:6px 0}
+ol.legal li::marker{font-weight:700;color:var(--accent-dark)}
+ul.legal li::marker{color:var(--accent)}
+.note{margin:12px 0;padding:12px 14px;background:var(--accent-soft);border-left:4px solid var(--accent);border-radius:0 12px 12px 0;font-size:.92rem;color:#284533}
+.note.warn{background:#fffaf0;border-left-color:var(--tbd-line);color:#5a4400}
+.kv{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:4px 16px;margin:14px 0}
+.kv dl{margin:0}
+.kv .row{display:grid;grid-template-columns:190px 1fr;gap:8px;padding:10px 0;border-bottom:1px solid var(--line)}
+.kv .row:last-child{border-bottom:0}
+.kv dt{font-size:.86rem;font-weight:800;color:var(--accent-dark)}
+.kv dd{margin:0;font-size:.95rem}
+.tbl{border-radius:12px;overflow:hidden;border:1px solid var(--line);background:var(--paper);margin:12px 0}
+.tbl.wide table{font-size:.87rem}
+.tbl.wide th,.tbl.wide td{padding:9px 10px}
+table{width:100%;border-collapse:collapse;font-size:.93rem;line-height:1.65}
+thead th{background:#f1ece3;text-align:left;font-size:.86rem;letter-spacing:.01em}
+th,td{padding:11px 13px;border-bottom:1px solid var(--line);vertical-align:top;text-align:left;overflow-wrap:break-word;word-break:keep-all}
+tbody tr:last-child td{border-bottom:0}
+.backtop{display:inline-flex;align-items:center;min-height:44px;font-size:.86rem;font-weight:700;color:var(--muted);text-decoration:none}
+.backtop:hover{color:var(--accent-dark)}
+hr.div{border:0;border-top:1px solid var(--line);margin:36px 0 0}
+section.en h2{font-size:1.3rem}
+.lang-note{margin:10px 0 0;font-size:.9rem;color:var(--muted)}
+footer.site{margin-top:40px;border-top:1px solid var(--line);padding:22px 0 34px;font-size:.88rem;color:var(--muted)}
+footer.site .foot{display:flex;flex-wrap:wrap;gap:6px 18px;justify-content:space-between;align-items:center}
+footer.site a{color:var(--muted);text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
+footer.site a:hover{color:var(--accent-dark);text-decoration:underline}
+@media (max-width:680px){
+  body{font-size:16.5px}
+  .nav{padding:6px 0}
+  nav.links{width:100%;overflow-x:auto;flex-wrap:nowrap;-webkit-overflow-scrolling:touch}
+  nav.links a{white-space:nowrap}
+  table.resp thead{display:none}
+  table.resp,table.resp tbody,table.resp tr,table.resp td{display:block;width:100%}
+  table.resp tr{padding:4px 0;border-bottom:1px solid var(--line)}
+  table.resp tbody tr:last-child{border-bottom:0}
+  table.resp td{border:0;padding:6px 13px}
+  table.resp td::before{content:attr(data-label);display:block;font-size:.76rem;font-weight:800;color:var(--accent-dark);letter-spacing:.02em;margin-bottom:2px}
+  .kv .row{grid-template-columns:1fr;gap:2px}
+  section.art,section.art h2,section.art h3{scroll-margin-top:124px}
+}
+@media print{
+  header.site{position:static}
+  .toc,.tbd-guide{break-inside:avoid}
+}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="wrap nav">
+    <a class="brand" href="index.html" aria-label="요리한컷 법적 고지 홈">
+      <span class="brand-mark" aria-hidden="true">요</span>
+      <span>요리한컷</span>
+    </a>
+    <nav class="links" aria-label="주요 메뉴">
+      <a href="index.html">안내</a>
+      <a href="privacy.html" aria-current="page">개인정보처리방침</a>
+      <a href="terms.html">이용약관</a>
+      <a href="account-deletion.html">계정 삭제</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+<article>
+  <header class="doc-head" id="top">
+    <p class="eyebrow">Privacy Policy</p>
+    <h1>개인정보처리방침</h1>
+    <p class="sub">요리한컷 (Yori Han Cut)</p>
+    <ul class="doc-meta">
+      <li><strong>시행일</strong> 2026년 12월 18일</li>
+      <li><strong>최종 업데이트</strong> 2026년 12월 18일</li>
+      <li><strong>적용 대상</strong> 요리한컷 앱 (com.yorihancut.app)</li>
+      <li><a href="#en" style="text-decoration:none">English version ↓</a></li>
+    </ul>
+    <p class="tbd-guide">아래 본문에서 노란색 <span class="tbd">확인 필요</span> 표시가 붙은 항목은 게시 전에 실제 정보로 확정하여 기재해야 하는 항목입니다. (운영자 상호·대표자명·사업자등록번호·주소·전화번호·개인정보 보호책임자 등)</p>
+  </header>
+
+  <nav class="toc" aria-label="목차">
+    <h2>목차</h2>
+    <ol>
+      <li><a href="#p1">1. 처리 목적</a></li>
+      <li><a href="#p2">2. 처리 항목 및 수집 방법</a></li>
+      <li><a href="#p3">3. 보유 기간</a></li>
+      <li><a href="#p4">4. 제3자 제공</a></li>
+      <li><a href="#p5">5. 처리의 위탁</a></li>
+      <li><a href="#p6">6. 국외 이전</a></li>
+      <li><a href="#p7">7. 자동 수집 장치·거부 방법</a></li>
+      <li><a href="#p8">8. 이용자의 권리·행사 방법</a></li>
+      <li><a href="#p9">9. 파기 절차·방법</a></li>
+      <li><a href="#p10">10. 가입 연령·아동·청소년</a></li>
+      <li><a href="#p11">11. 안전성 확보 조치</a></li>
+      <li><a href="#p12">12. 보호책임자·문의처</a></li>
+      <li><a href="#p13">13. 권익침해 구제 방법</a></li>
+      <li><a href="#p14">14. 고지의 의무</a></li>
+      <li><a href="#en">English</a></li>
+    </ol>
+  </nav>
+
+  <section class="kv" aria-label="처리자 정보">
+    <dl>
+      <div class="row"><dt>개인정보처리자</dt><dd>요리한컷 운영자 (이하 “처리자”) — 상호·사업자등록 여부 <span class="tbd">확인 필요</span></dd></div>
+      <div class="row"><dt>대표자</dt><dd><span class="tbd">확인 필요</span></dd></div>
+      <div class="row"><dt>사업자등록번호</dt><dd><span class="tbd">확인 필요</span> (사업자등록이 없는 경우 “해당 없음”으로 기재)</dd></div>
+      <div class="row"><dt>주소</dt><dd><span class="tbd">확인 필요</span></dd></div>
+      <div class="row"><dt>문의 이메일</dt><dd><a href="mailto:meai20011111@gmail.com">meai20011111@gmail.com</a></dd></div>
+      <div class="row"><dt>전화번호</dt><dd><span class="tbd">확인 필요</span></dd></div>
+    </dl>
+  </section>
+
+  <p>요리한컷(이하 “서비스”)을 운영하는 요리한컷 운영자(이하 “처리자”)는 「개인정보 보호법」 등 관계 법령에 따라 이용자의 개인정보를 보호하고, 이와 관련한 고충을 신속하게 처리할 수 있도록 다음과 같이 개인정보처리방침을 수립·공개합니다.</p>
+
+  <section class="art" id="p1">
+    <h2>1. 개인정보의 처리 목적</h2>
+    <p>처리자는 다음 목적 범위에서 개인정보를 처리합니다. 처리한 개인정보는 아래 목적 이외의 용도로는 이용하지 않으며, 목적이 변경되는 경우에는 별도의 동의를 받는 등 필요한 조치를 이행합니다.</p>
+    <ol class="legal">
+      <li><strong>회원 식별 및 계정 관리</strong>: 가입·로그인, 본인 확인, 부정 이용 방지, 계정 삭제 처리, <strong>카카오·구글 소셜 로그인 계정 연동, 기기 변경·앱 재설치 시 기록·포인트 복구</strong></li>
+      <li><strong>서비스 핵심 기능 제공</strong>: 요리 사진 인증, 연속 기록(연속 인증 일수) 산정, 한 줄 메모·레시피 저장, 집밥 절약 계산기, 공유용 요리 카드 생성</li>
+      <li><strong>중복·부정 인증 방지</strong>: 동일 사진 재사용·도용 방지, 비정상 적립 탐지</li>
+      <li><strong>포인트 적립 및 리워드 지급</strong>: 광고 시청·앱 내 활동에 따른 포인트 적립, <strong>네이버페이 포인트</strong> 교환 신청·지급 및 그 내역 관리</li>
+      <li><strong>광고 게재 및 성과 측정</strong>: 맞춤형·비맞춤형 광고 제공, 광고 노출·클릭 측정, 부정 트래픽 방지</li>
+      <li><strong>서비스 개선 및 통계</strong>: 이용 현황 분석, 오류 진단, 기능 개선</li>
+      <li><strong>고지·안내</strong>: 공지사항, 정책 변경, 문의 응대</li>
+      <li><strong>장보기·제휴 링크 제공</strong>: 추천 요리의 재료 목록 제공, <strong>쿠팡파트너스 제휴 링크</strong> 연결 및 구매 실적 확인</li>
+      <li><strong>유료 구독 관리</strong>: 월 1,900원 구독의 가입·갱신·해지 상태 확인과 혜택(광고 제거·스탬프 2배) 적용</li>
+    </ol>
+    <a class="backtop" href="#top">↑ 목차로</a>
+  </section>
+
+  <section class="art" id="p2">
+    <h2>2. 처리하는 개인정보 항목 및 수집 방법</h2>
+    <div class="tbl">
+      <table class="resp">
+        <thead><tr><th>구분</th><th>수집 항목</th><th>수집 시점·방법</th></tr></thead>
+        <tbody>
+          <tr>
+            <td data-label="구분"><strong>필수 — 계정</strong></td>
+            <td data-label="수집 항목"><strong>소셜 로그인 식별자</strong>(카카오 <strong>회원번호</strong>, <strong>Google 계정 고유 ID(sub)</strong>), 동의 범위 내 <strong>프로필 정보(닉네임·프로필 사진)</strong>, 동의 시 <strong>이메일 주소</strong>, 서비스 닉네임, 생년월일(연령 확인용), <strong>기기 익명 식별자</strong>(로그인 전 사용, 로그인 시 소셜 계정에 연결)</td>
+            <td data-label="수집 시점·방법">카카오·구글 <strong>동의 화면</strong>을 통해 전달받거나, 온보딩에서 이용자 입력</td>
+          </tr>
+          <tr>
+            <td data-label="구분"><strong>필수 — 소셜 연동 상태</strong></td>
+            <td data-label="수집 항목">연동한 소셜 로그인 수단(카카오/구글), 연동 시각, 연동 상태(연결/해제)</td>
+            <td data-label="수집 시점·방법">소셜 로그인·연동 해제 시 자동 생성</td>
+          </tr>
+          <tr>
+            <td data-label="구분"><strong>필수 — 서비스 이용</strong></td>
+            <td data-label="수집 항목">요리 인증 사진(<strong>이용자 기기에 저장</strong>), 인증 일시, 한 줄 메모, 레시피, <strong>재료 목록</strong>, 연속 인증 일수, 추천 요리 선택 기록, 포인트 적립·교환 내역</td>
+            <td data-label="수집 시점·방법">사진 촬영·저장, 기능 이용 시 자동 생성</td>
+          </tr>
+          <tr>
+            <td data-label="구분"><strong>필수 — 부정 인증 방지</strong></td>
+            <td data-label="수집 항목"><strong>사진의 지각적 해시값(pHash)</strong>, <strong>사진 촬영 시각</strong>, <strong>AI 음식 판독 결과(음식 여부·음식명·신뢰도)</strong>, 기기 식별 정보(모델·OS 버전·앱 버전), 접속 IP, 접속 로그, 부정 적립 이력</td>
+            <td data-label="수집 시점·방법">서비스 이용 과정에서 자동 생성·수집</td>
+          </tr>
+          <tr>
+            <td data-label="구분"><strong>선택 — 광고</strong></td>
+            <td data-label="수집 항목">광고 식별자(Android 광고 ID / iOS IDFA), 광고 노출·클릭 기록</td>
+            <td data-label="수집 시점·방법">광고 SDK를 통해 자동 수집. iOS는 앱 추적 투명성(ATT) 동의를 받은 경우에만 수집</td>
+          </tr>
+          <tr>
+            <td data-label="구분"><strong>선택 — 리워드 지급</strong></td>
+            <td data-label="수집 항목">네이버 계정 연동 식별값, 지급 포인트, 지급 일시·상태</td>
+            <td data-label="수집 시점·방법">네이버페이 포인트 교환 신청·연동 시 이용자 입력</td>
+          </tr>
+          <tr>
+            <td data-label="구분"><strong>선택 — 문의</strong></td>
+            <td data-label="수집 항목">이메일 주소, 문의 내용</td>
+            <td data-label="수집 시점·방법">고객 문의 접수 시</td>
+          </tr>
+          <tr>
+            <td data-label="구분"><strong>선택 — 구독</strong></td>
+            <td data-label="수집 항목">구독 상품명, 구독 상태(가입·갱신·해지), 스토어 영수증 식별값</td>
+            <td data-label="수집 시점·방법">스토어 인앱결제 후 영수증 검증 시. <strong>카드번호 등 결제수단 정보는 수집하지 않습니다</strong>(스토어가 처리)</td>
+          </tr>
+          <tr>
+            <td data-label="구분"><strong>선택 — 장보기 제휴</strong></td>
+            <td data-label="수집 항목">제휴 링크 클릭 일시·링크 식별값(쿠팡파트너스 추적값), 구매 실적(제휴사가 집계·제공하는 범위)</td>
+            <td data-label="수집 시점·방법">장보기 링크를 누를 때 제휴 파라미터가 붙은 주소로 이동</td>
+          </tr>
+          <tr>
+            <td data-label="구분"><strong>선택 — 더 벌기(오퍼월)</strong></td>
+            <td data-label="수집 항목">오퍼 참여 기록(참여 일시·완료 여부), 광고 식별자, 기기 정보</td>
+            <td data-label="수집 시점·방법">오퍼월 SDK를 통해 수집</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p><strong>수집하지 않는 정보</strong>: <strong>사진첩(갤러리)에 저장된 기존 사진</strong>(서비스는 사진첩 접근 권한을 요청하지 않습니다), 위치정보, 연락처, 통화·문자 기록, 건강·의료 정보, 주민등록번호, 계좌번호, <strong>카드번호 등 결제수단 정보</strong>, <strong>소셜 계정의 비밀번호</strong>, 그리고 <strong>소셜 로그인에서 요청하지 않은 정보</strong>(친구 목록, 연락처, 게시물, 캘린더 등). 처리자는 서비스 제공에 필요한 최소한의 개인정보만 수집합니다.</p>
+    <p class="note">이메일·비밀번호 계정은 1차 출시에 포함하지 않습니다. 1차 로그인 수단은 카카오·구글 소셜 로그인이며, 이메일·비밀번호 로그인을 나중에 도입하는 경우 이 표와 2-3항에 비밀번호(단방향 암호화 저장) 항목을 추가합니다.</p>
+
+    <h3 id="p2-1">2-1. 사진과 AI 판독에 관한 안내</h3>
+    <ol class="legal">
+      <li><strong>촬영 방식</strong>: 서비스는 <strong>앱 내 카메라로 그 자리에서 촬영한 사진만</strong> 인증으로 인정합니다. 사진첩에서 기존 사진을 고르는 기능은 없으며, 이를 위해 사진첩 접근 권한을 요청하지 않습니다.</li>
+      <li><strong>원본 사진의 저장 위치</strong>: 촬영한 <strong>원본 사진은 이용자 기기에만 저장</strong>됩니다. 처리자의 서버에는 원본 사진을 저장하지 않습니다. 인증 판독을 위해 사진이 서버로 <strong>일시 전송</strong>되며, 판독이 끝나면 서버에서 <strong>지체 없이 파기</strong>합니다.</li>
+      <li><strong>서버에 저장되는 것</strong>: 원본 사진 대신 <strong>지각적 해시값(pHash)</strong>, <strong>촬영 시각</strong>, <strong>AI 판독 결과</strong>만 저장합니다. pHash는 사진을 원래대로 복원할 수 없는 값이며, 같은 사진의 재사용을 막는 목적으로만 사용합니다.</li>
+      <li><strong>AI 판독</strong>: 음식 사진인지 확인하기 위해 <strong>Google LLC의 Gemini API(유료 티어)</strong>를 사용합니다. 유료 티어는 제출한 사진과 응답을 <strong>Google의 제품 개선이나 모델 학습에 사용하지 않으며</strong>, Google의 데이터 처리 부속서(DPA)에 따라 처리됩니다. Google은 남용 탐지를 위한 로그만 제한된 기간 보관합니다.</li>
+      <li><strong>얼굴 포함 가능성</strong>: 요리 인증 사진에는 이용자 또는 다른 사람의 얼굴이 포함될 수 있습니다. 처리자는 해당 사진을 <strong>요리 인증 여부 확인과 이용자 본인의 기록 확인 목적</strong>으로만 사용하며, <strong>광고 타게팅·프로파일링·제3자 판매에 사용하지 않습니다.</strong></li>
+      <li><strong>복원 불가 안내</strong>: 원본 사진은 서버에 없으므로, <strong>기기에서 사진을 삭제하거나 앱을 삭제하면 해당 사진은 복구되지 않습니다.</strong> 기록(음식명·메모·레시피·적립 내역)은 계정에 남습니다.</li>
+    </ol>
+
+    <h3 id="p2-2">2-2. 동의 절차(온보딩)</h3>
+    <ol class="legal">
+      <li>서비스는 첫 실행 시 <strong>온보딩</strong>에서 ① 서비스 소개 ② 닉네임·생년월일 입력 ③ <strong>이용약관 및 본 개인정보처리방침 동의</strong> 순서로 진행합니다.</li>
+      <li>동의는 <strong>필수 항목과 선택 항목을 분리</strong>해 받습니다. 필수(서비스 이용약관, 개인정보 수집·이용, <strong>만 18세 이상 확인</strong>)에 동의하지 않으면 가입할 수 없고, <strong>선택(마케팅·알림 수신)</strong>에 동의하지 않아도 모든 기능을 이용할 수 있습니다.</li>
+      <li><strong>생년월일로 만 18세 미만임이 확인되면 가입을 진행하지 않고 안내합니다.</strong> (10항)</li>
+      <li>알림 권한은 온보딩에서 몰아서 요구하지 않고, <strong>첫 인증을 마친 뒤 필요할 때</strong> 요청합니다. 거부해도 포인트 적립·교환에 차이가 없습니다.</li>
+    </ol>
+
+    <h3 id="p2-3">2-3. 소셜 로그인(카카오·구글)에 관한 안내</h3>
+    <ol class="legal">
+      <li><strong>로그인 수단</strong>: 서비스는 <strong>주식회사 카카오(카카오 로그인)</strong>와 <strong>Google LLC(Google 계정 로그인)</strong>를 로그인 수단으로 사용합니다. 인증은 각 사의 로그인 화면에서 이루어지며, <strong>처리자는 소셜 계정의 비밀번호를 받지 않습니다.</strong></li>
+      <li><strong>전달받는 항목</strong>
+        <ul class="legal">
+          <li><strong>카카오</strong>: <strong>회원번호</strong>(앱별 고유 식별자), 동의 시 <strong>닉네임·프로필 사진</strong>, 동의 시 <strong>카카오계정 대표 이메일</strong>(이메일 동의항목은 카카오 <strong>비즈 앱</strong> 승인 후 제공 가능)</li>
+          <li><strong>Google</strong>: <strong>계정 고유 ID(sub)</strong>, <strong>이메일 주소</strong>, <strong>이름·프로필 사진</strong>(동의 범위)</li>
+          <li>위 항목은 <strong>로그인한 계정을 식별</strong>하고, <strong>기기 변경·앱 재설치 시 기록·연속 일수·포인트를 복구</strong>하는 목적으로만 사용합니다.</li>
+        </ul>
+      </li>
+      <li><strong>동의 범위와 거부</strong>: 프로필·이메일 등은 소셜 플랫폼의 동의 화면에서 <strong>선택 동의</strong>로 제공될 수 있습니다. 동의하지 않아도 로그인할 수 있으며, 이 경우 서비스 닉네임은 이용자가 직접 입력합니다. <strong>선택 항목에 동의하지 않아도 포인트 적립·교환에 차이가 없습니다.</strong></li>
+      <li><strong>토큰 처리</strong>: 로그인 시 발급되는 소셜 플랫폼의 액세스 토큰은 <strong>서버에서 로그인 검증에만 사용</strong>하고, 서비스 세션 토큰으로 바꾼 뒤 <strong>저장하지 않는 것을 원칙</strong>으로 합니다(보관이 필요한 최소 항목만 암호화 보관).</li>
+      <li><strong>연동 해제</strong>: 이용자는 카카오톡 <strong>[더보기 → 설정 → 카카오계정 → 계정 이용 → 연결된 서비스]</strong> 또는 Google 계정 <strong>[보안 → 타사 앱 및 서비스]</strong>에서 언제든지 연결을 해제할 수 있습니다. 연결을 해제하면 서비스 로그인이 해제되며, <strong>회원 탈퇴를 원하면 앱 내 [설정 → 계정 → 회원 탈퇴]</strong>를 따로 진행해야 합니다(8항).</li>
+      <li><strong>제3자 제공 아님</strong>: 소셜 로그인은 이용자가 카카오·구글에서 직접 인증하고 처리자가 그 결과를 전달받는 구조입니다. 처리자는 이용자의 <strong>인증 기록·포인트·사진을 카카오·구글에 제공하지 않습니다.</strong></li>
+    </ol>
+    <a class="backtop" href="#top">↑ 목차로</a>
+  </section>
+
+  <section class="art" id="p3">
+    <h2>3. 개인정보의 처리 및 보유 기간</h2>
+    <p>처리자는 법령에 따른 보유 기간 또는 이용자로부터 동의받은 기간 내에서 개인정보를 처리·보유하며, 그 기간이 지나면 지체 없이 파기합니다.</p>
+    <div class="tbl">
+      <table class="resp">
+        <thead><tr><th>항목</th><th>보유 기간</th></tr></thead>
+        <tbody>
+          <tr><td data-label="항목">계정 정보(소셜 식별자·이메일·프로필·닉네임 등)</td><td data-label="보유 기간"><strong>회원 탈퇴 또는 소셜 연동 해제 시까지</strong> (탈퇴 즉시 또는 최대 30일 내 파기, 파기 완료 시 통지)</td></tr>
+          <tr><td data-label="항목"><strong>소셜 로그인 연동 정보</strong>(카카오 회원번호·Google 계정 고유 ID, 연동 시각·상태)</td><td data-label="보유 기간"><strong>회원 탈퇴 또는 연결 해제 시까지</strong> — 탈퇴 시 서버(D1)에서 삭제하고 카카오·구글에 연결 해제를 요청</td></tr>
+          <tr><td data-label="항목">인증 기록·메모·레시피·연속 일수</td><td data-label="보유 기간">회원 탈퇴 시까지 (이용자가 개별 삭제한 경우 즉시 삭제)</td></tr>
+          <tr><td data-label="항목"><strong>요리 인증 사진 원본</strong></td><td data-label="보유 기간"><strong>처리자 보유 없음</strong> — 이용자 기기에만 저장. 기기에서 삭제하면 즉시 소멸</td></tr>
+          <tr><td data-label="항목"><strong>사진 pHash</strong></td><td data-label="보유 기간">회원 탈퇴 시까지 (탈퇴 후 재가입을 통한 재사용 방지 목적의 분리 보관 기간: <span class="tbd">확인 필요</span>)</td></tr>
+          <tr><td data-label="항목"><strong>AI 판독 요청·응답 로그</strong></td><td data-label="보유 기간"><strong>30일</strong> (오류 대응·남용 탐지)</td></tr>
+          <tr><td data-label="항목">포인트 적립·지급 내역</td><td data-label="보유 기간"><strong>지급 완료 후 5년</strong> (전자상거래법상 대금결제·재화 공급 기록 보존)</td></tr>
+          <tr><td data-label="항목">리워드 지급 대행사 전송 기록(네이버 계정 연동 식별값 등)</td><td data-label="보유 기간">지급 완료 후 1년 (분쟁 대응)</td></tr>
+          <tr><td data-label="항목">계약·청약철회·불만 처리 기록</td><td data-label="보유 기간"><strong>3년</strong> (전자상거래법)</td></tr>
+          <tr><td data-label="항목">표시·광고 기록</td><td data-label="보유 기간"><strong>6개월</strong> (전자상거래법)</td></tr>
+          <tr><td data-label="항목">접속 로그·IP</td><td data-label="보유 기간"><strong>3개월</strong> (통신비밀보호법 시행령)</td></tr>
+          <tr><td data-label="항목">부정 이용 기록</td><td data-label="보유 기간"><strong>1년</strong> (재가입·재어뷰징 방지)</td></tr>
+          <tr><td data-label="항목"><strong>구독 결제·해지 기록</strong></td><td data-label="보유 기간"><strong>5년</strong> (전자상거래법상 대금결제·계약 기록)</td></tr>
+          <tr><td data-label="항목"><strong>오퍼월 참여·포인트 지급 기록</strong></td><td data-label="보유 기간">지급 완료 후 <strong>5년</strong> (포인트 지급 내역과 동일 기준)</td></tr>
+          <tr><td data-label="항목"><strong>제휴 링크 클릭 기록</strong></td><td data-label="보유 기간"><strong>1년</strong> (제휴 정산·분쟁 대응)</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <a class="backtop" href="#top">↑ 목차로</a>
+  </section>
+
+  <section class="art" id="p4">
+    <h2>4. 개인정보의 제3자 제공</h2>
+    <p>처리자는 원칙적으로 이용자의 개인정보를 제3자에게 제공하지 않습니다. 다음의 경우에만 제공하며, 제공할 때에는 <strong>제공받는 자·목적·항목·보유 기간을 사전에 고지하고 별도로 동의</strong>를 받습니다.</p>
+    <div class="tbl">
+      <table class="resp">
+        <thead><tr><th>제공받는 자</th><th>제공 목적</th><th>제공 항목</th><th>보유 기간</th></tr></thead>
+        <tbody>
+          <tr>
+            <td data-label="제공받는 자"><strong>네이버파이낸셜(주)</strong> — 네이버페이 포인트 발행·지급</td>
+            <td data-label="제공 목적">광고 참여 대가로 네이버페이 포인트 지급</td>
+            <td data-label="제공 항목">이용자 식별값, 연동된 네이버 계정 식별자, 지급 포인트</td>
+            <td data-label="보유 기간">해당 사업자 정책에 따름</td>
+          </tr>
+          <tr>
+            <td data-label="제공받는 자"><strong>쿠팡(주)</strong> — 쿠팡파트너스</td>
+            <td data-label="제공 목적">장보기 제휴 링크를 통한 상품 구매 연결·실적 집계</td>
+            <td data-label="제공 항목">링크 클릭 시 전달되는 제휴 식별값, 구매·정산 정보(제휴사가 처리)</td>
+            <td data-label="보유 기간">제휴사 정책에 따름</td>
+          </tr>
+          <tr>
+            <td data-label="제공받는 자">수사기관 등</td>
+            <td data-label="제공 목적">법령에 따른 요청</td>
+            <td data-label="제공 항목">법령이 정한 범위</td>
+            <td data-label="보유 기간">법령이 정한 기간</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">광고 게재·리워드 지급 대행(애드팝콘)은 개인정보를 넘겨주는 ‘제3자 제공’이 아니라 처리위탁으로 보아 아래 <strong>5항</strong>에 적었습니다. 실제 계약 구조가 제공에 해당하는 경우 이 표로 옮겨 적습니다. <strong>소셜 로그인은 제3자 제공이 아닙니다.</strong> 카카오·구글 로그인은 이용자가 해당 플랫폼에서 직접 인증하고 처리자가 그 결과(식별자·동의 항목)를 전달받는 구조이며, 처리자는 보유한 기록·포인트·인증 기록을 카카오·구글에 제공하지 않습니다(2-3항 6호).</p>
+    <a class="backtop" href="#top">↑ 목차로</a>
+  </section>
+
+  <section class="art" id="p5">
+    <h2>5. 개인정보 처리의 위탁</h2>
+    <p>처리자는 원활한 서비스 제공을 위해 다음과 같이 개인정보 처리 업무를 위탁하고 있으며, 위탁계약 시 개인정보 보호 관련 법령 준수, 안전성 확보 조치, 재위탁 제한, 손해배상 등을 규정합니다.</p>
+    <div class="tbl">
+      <table class="resp">
+        <thead><tr><th>위탁받는 자</th><th>위탁 업무</th><th>처리 정보</th></tr></thead>
+        <tbody>
+          <tr><td data-label="위탁받는 자"><strong>Cloudflare, Inc.</strong></td><td data-label="위탁 업무">서버(Workers)·데이터베이스(D1) 운영, 접속 로그 처리</td><td data-label="처리 정보">계정 정보, 인증 기록, pHash, 판독 결과, 기기·접속 정보</td></tr>
+          <tr><td data-label="위탁받는 자"><strong>Google LLC (Gemini API)</strong></td><td data-label="위탁 업무">음식 사진 판독</td><td data-label="처리 정보">판독용으로 일시 전송된 사진, 판독 결과</td></tr>
+          <tr><td data-label="위탁받는 자"><strong>애드팝콘</strong> (국내)</td><td data-label="위탁 업무">보상형 광고 게재·성과 측정·부정 참여 검증, 네이버페이 포인트 지급 대행</td><td data-label="처리 정보">이용자 식별값(USN), 광고 참여 기록, 지급 요청 정보</td></tr>
+          <tr><td data-label="위탁받는 자"><strong>Google LLC (AdMob)</strong></td><td data-label="위탁 업무">배너·전면(비보상) 광고 게재·성과 측정</td><td data-label="처리 정보">광고 식별자, IP, 기기 정보, 노출·클릭 기록</td></tr>
+          <tr><td data-label="위탁받는 자"><strong>TNK Factory</strong> (도입 시)</td><td data-label="위탁 업무">‘더 벌기’ 오퍼월 게재·참여 검증·보상 지급 대행</td><td data-label="처리 정보">참여 식별값, 오퍼 완료 기록, 기기·광고 식별자</td></tr>
+          <tr><td data-label="위탁받는 자"><strong>Apple Inc. / Google LLC</strong> (스토어)</td><td data-label="위탁 업무">구독 결제 처리·영수증 발급·구독 관리</td><td data-label="처리 정보">구독 상품·결제·해지 정보(결제수단 정보는 각 사가 보유)</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>위탁 업무의 내용이나 수탁자가 변경될 경우 지체 없이 본 방침을 통해 공개합니다. 향후 본인확인기관, 푸시 알림 발송 사업자, 고객문의 도구를 도입하는 경우에는 도입 전에 본 방침을 통해 수탁자와 업무 내용을 공개합니다.</p>
+    <p class="note"><strong>소셜 로그인 제공자(카카오·Google)는 처리자의 수탁자가 아닙니다.</strong> 로그인 인증은 각 사가 자신의 개인정보처리방침에 따라 처리하며, 처리자는 인증 결과만 전달받습니다.</p>
+    <a class="backtop" href="#top">↑ 목차로</a>
+  </section>
+
+  <section class="art" id="p6">
+    <h2>6. 개인정보의 국외 이전</h2>
+    <p>서비스는 아래와 같이 개인정보를 국외로 이전하거나 국외 사업자에게 처리 업무를 위탁합니다. (「개인정보 보호법」 제28조의8)</p>
+    <div class="tbl wide">
+      <table class="resp">
+        <thead><tr><th>이전받는 자(사업자)</th><th>국가</th><th>이전 항목</th><th>이전 목적</th><th>이전 방법·시기</th><th>보유 기간</th></tr></thead>
+        <tbody>
+          <tr>
+            <td data-label="이전받는 자"><strong>Google LLC</strong> (AdMob)</td>
+            <td data-label="국가">미국</td>
+            <td data-label="이전 항목">광고 식별자, IP 주소, 기기 정보, 광고 노출·클릭 기록</td>
+            <td data-label="이전 목적">비보상 광고 게재, 성과 측정, 부정 트래픽 방지</td>
+            <td data-label="이전 방법·시기">앱 실행 및 광고 표시 시 네트워크를 통해 전송</td>
+            <td data-label="보유 기간">해당 사업자 정책에 따름</td>
+          </tr>
+          <tr>
+            <td data-label="이전받는 자"><strong>Cloudflare, Inc.</strong> (Workers·D1)</td>
+            <td data-label="국가">미국 (본사) — 서비스 운영상 전 세계 엣지 네트워크를 경유할 수 있음. D1 데이터 저장 리전 <span class="tbd">확인 필요</span></td>
+            <td data-label="이전 항목">계정 정보, 인증 기록, pHash, 촬영 시각, 판독 결과, 기기·접속 정보</td>
+            <td data-label="이전 목적">서버·데이터베이스 운영, 중복 인증 확인, 서비스 제공</td>
+            <td data-label="이전 방법·시기">회원가입·인증·기록 저장 시 API 호출로 전송</td>
+            <td data-label="보유 기간">회원 탈퇴 시까지 등 3항 기간</td>
+          </tr>
+          <tr>
+            <td data-label="이전받는 자"><strong>Google LLC</strong> (Gemini API)</td>
+            <td data-label="국가">미국</td>
+            <td data-label="이전 항목">판독용으로 전송한 요리 사진, 판독 결과(음식 여부·음식명·신뢰도)</td>
+            <td data-label="이전 목적">음식 사진 여부 판독</td>
+            <td data-label="이전 방법·시기">인증 시 API 호출로 전송, 판독 후 원본은 파기</td>
+            <td data-label="보유 기간">판독 처리 즉시(원본), 남용 로그는 Google 정책에 따름</td>
+          </tr>
+          <tr>
+            <td data-label="이전받는 자"><strong>Google LLC</strong> (Google 계정 로그인)</td>
+            <td data-label="국가">미국</td>
+            <td data-label="이전 항목">로그인 인증 요청 정보(앱 식별자, 기기·접속 정보), 전달받는 계정 고유 ID·이메일·이름·프로필 사진(동의 범위)</td>
+            <td data-label="이전 목적">소셜 로그인 인증, 계정 식별</td>
+            <td data-label="이전 방법·시기">로그인 시 Google 로그인 화면을 통해 전송·수신</td>
+            <td data-label="보유 기간">회원 탈퇴 또는 연동 해제 시까지</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note"><strong>카카오 로그인은 국외 이전이 아닙니다</strong> — 주식회사 카카오(국내)가 인증을 처리하며, 그 이후의 처리는 카카오의 개인정보처리방침을 따릅니다.</p>
+    <ol class="legal">
+      <li>이용자는 국외 이전을 <strong>거부할 수 있습니다.</strong></li>
+      <li>다만 <strong>사진 판독(Gemini)과 서버 운영(Cloudflare)은 서비스의 핵심 기능</strong>이므로, 이 이전을 거부하면 <strong>요리 인증과 기록 저장을 이용할 수 없습니다.</strong> (거부권 행사 = 서비스 이용 제한)</li>
+      <li><strong>광고 식별자 이전(AdMob)</strong>을 거부하면 맞춤형 광고가 제공되지 않고 <strong>비맞춤형 광고</strong>가 표시되며, <strong>포인트 적립 기능은 그대로 이용할 수 있습니다.</strong></li>
+      <li><strong>Google 로그인의 국외 이전을 거부하면 Google 로그인을 사용할 수 없습니다.</strong> 이 경우 <strong>카카오 로그인</strong> 또는 <strong>로그인 없이(기기 익명)</strong> 이용할 수 있으나, <strong>기기 변경·앱 재설치 시 기록·포인트가 복구되지 않습니다.</strong></li>
+      <li><strong>국외 이전을 거부하려면</strong> <a href="mailto:meai20011111@gmail.com">meai20011111@gmail.com</a>으로 요청하거나, 앱 설정에서 맞춤형 광고를 끌 수 있습니다.</li>
+    </ol>
+    <p class="note"><strong>인앱결제(구독)와 제휴 링크</strong>: 구독 결제는 <strong>Apple/Google 스토어</strong>가 처리하며, 처리자는 결제수단 정보를 받지 않고 <strong>영수증·구독 상태만</strong> 확인합니다. 장보기 링크를 누르면 <strong>쿠팡(주)</strong>으로 이동하며 그 시점부터는 쿠팡의 개인정보처리방침이 적용됩니다.</p>
+    <a class="backtop" href="#top">↑ 목차로</a>
+  </section>
+
+  <section class="art" id="p7">
+    <h2>7. 개인정보의 자동 수집 장치(광고 식별자·쿠키 등) 및 거부 방법</h2>
+    <ol class="legal">
+      <li>처리자는 광고 게재·성과 측정을 위해 <strong>광고 식별자</strong>(Android 광고 ID, iOS IDFA) 및 이와 유사한 자동 수집 장치를 사용합니다.</li>
+      <li><strong>거부·재설정 방법</strong>
+        <ul class="legal">
+          <li><strong>Android</strong>: 설정 → Google → 모든 서비스 → 광고 → “광고 ID 삭제” 또는 “광고 ID 재설정”</li>
+          <li><strong>iOS</strong>: 설정 → 개인정보 보호 및 보안 → 추적 → 앱이 추적을 요청하도록 허용 끄기 (앱별 설정 가능)</li>
+          <li><strong>앱 내 설정 화면</strong>에서도 맞춤형 광고 수신을 끌 수 있도록 제공합니다.</li>
+        </ul>
+      </li>
+      <li>거부 시 맞춤형 광고는 제공되지 않으나, <strong>비맞춤형 광고는 계속 표시될 수 있습니다.</strong> 포인트 적립·교환은 동일하게 이용할 수 있습니다.</li>
+      <li>‘더 벌기’ 오퍼월과 전면광고도 같은 광고 식별자를 사용합니다. 오퍼월 참여 여부는 참여 기록으로만 확인하며, 이를 포인트 외 다른 목적에 쓰지 않습니다.</li>
+    </ol>
+    <a class="backtop" href="#top">↑ 목차로</a>
+  </section>
+
+  <section class="art" id="p8">
+    <h2>8. 이용자 및 법정대리인의 권리와 행사 방법</h2>
+    <ol class="legal">
+      <li>이용자는 언제든지 <strong>개인정보 열람·정정·삭제·처리정지</strong>를 요구할 수 있습니다.</li>
+      <li><strong>행사 방법</strong>: 앱 내 [설정 → 계정 → 개인정보] 메뉴, 또는 <a href="mailto:meai20011111@gmail.com">meai20011111@gmail.com</a>로 요청. 처리자는 본인 확인 후 <strong>10일 이내</strong>에 조치합니다.</li>
+      <li><strong>계정 삭제(회원 탈퇴)</strong>: 앱 내 <strong>[설정 → 계정 → 회원 탈퇴]</strong>에서 직접 삭제를 시작할 수 있습니다. 삭제 화면은 ① <strong>잔액·기록이 함께 삭제된다는 안내</strong> → ② 확인(필요 시 본인 확인) → ③ 삭제 완료 순서로 진행되며, 앱을 설치하지 않은 상태에서도 이 사이트의 <a href="account-deletion.html">계정 삭제 요청 페이지</a>에서 삭제를 요청할 수 있습니다.<br>
+      탈퇴 시 다음을 함께 처리합니다.
+        <ul class="legal">
+          <li>① <strong>서버(Cloudflare D1)에 저장된 계정 정보와 소셜 로그인 연동 정보</strong>(카카오 회원번호·Google 계정 고유 ID, 연동 시각·상태, 프로필·이메일)를 삭제하고,</li>
+          <li>② <strong>소셜 플랫폼에 연결 해제를 요청</strong>합니다(카카오 <strong>연결 끊기</strong>, Google <strong>계정 연결 해제·토큰 폐기</strong>). 처리 결과를 확인한 뒤 연동 정보를 완전히 삭제하며, 실패 시 재시도하고 그 사실을 이용자에게 알립니다.</li>
+          <li>③ <strong>기기에 저장된 데이터(사진 포함)와 로그인 상태</strong>를 삭제합니다.</li>
+        </ul>
+      기록·메모·pHash·판독 결과 등 계정과 연결된 개인정보도 함께 파기하며, 법령상 보존이 필요한 항목은 9항에 따라 일정 기간 분리 보관 후 파기합니다.</li>
+      <li><strong>로그아웃과 탈퇴의 차이</strong>: 로그아웃은 기기의 로그인 상태만 해제하고 <strong>서버의 계정·기록·포인트는 유지</strong>합니다. 기록·포인트 삭제는 <strong>회원 탈퇴</strong>에서만 이루어집니다. 다른 소셜 계정으로 로그인하면 <strong>그 계정의 데이터만</strong> 보이며, 이전 계정의 기록과 섞이지 않습니다.</li>
+      <li><strong>사진 삭제</strong>: 사진 원본은 기기에 있으므로 기록 화면에서 사진을 삭제하면 기기에서도 삭제됩니다. 서버에서는 해당 기록의 판독 결과와 pHash가 함께 삭제됩니다.</li>
+      <li>이용자가 동의를 철회하면, 동의 철회 전 적법하게 수집된 정보의 처리에는 영향이 없습니다.</li>
+      <li>법정대리인은 만 18세 미만 미성년자의 권리를 대리 행사할 수 있습니다.</li>
+    </ol>
+    <a class="backtop" href="#top">↑ 목차로</a>
+  </section>
+
+  <section class="art" id="p9">
+    <h2>9. 개인정보의 파기 절차 및 방법</h2>
+    <ol class="legal">
+      <li><strong>파기 절차</strong>: 파기 사유가 발생한 개인정보를 선정하고, 개인정보 보호책임자의 승인을 받아 파기합니다.</li>
+      <li><strong>파기 방법</strong>
+        <ul class="legal">
+          <li>전자적 파일: 복구할 수 없는 방법으로 영구 삭제</li>
+          <li>종이 문서: 분쇄 또는 소각</li>
+        </ul>
+      </li>
+      <li><strong>판독용 임시 전송본</strong>: AI 판독이 끝난 사진 업로드본은 서버 저장 없이 즉시 파기합니다.</li>
+      <li><strong>소셜 로그인 연동 정보</strong>: 회원 탈퇴 시 서버(D1)에서 삭제하고, 카카오·구글에 <strong>연결 해제</strong>를 요청한 뒤 결과를 확인합니다. 연결 해제만 요청한 경우에도 서비스의 로그인 연결 정보를 지체 없이 삭제합니다.</li>
+      <li><strong>법령상 보존</strong>: 다른 법령에 따라 보존해야 하는 정보는 해당 기간 동안 <strong>별도의 저장 공간에 분리 보관</strong>하며, 보존 목적 이외의 용도로는 이용하지 않습니다.</li>
+    </ol>
+    <a class="backtop" href="#top">↑ 목차로</a>
+  </section>
+
+  <section class="art" id="p10">
+    <h2>10. 가입 연령 및 아동·청소년의 개인정보</h2>
+    <p class="note"><strong>가입 연령: 만 18세 이상.</strong> 서비스는 AI 판독에 <strong>Gemini Developer API</strong>를 사용하며, 동 추가 약관은 <strong>18세 이상만 API를 사용</strong>할 수 있고 18세 미만이 이용하거나 이용할 가능성이 있는 앱에 API를 사용할 수 없다고 정합니다. 이에 서비스는 <strong>만 18세 미만의 가입을 받지 않습니다.</strong></p>
+    <ol class="legal">
+      <li>처리자는 <strong>만 18세 미만의 회원가입을 받지 않습니다.</strong> 온보딩에서 생년월일을 입력받아 만 18세 미만으로 확인된 경우 가입을 진행하지 않고 안내합니다.</li>
+      <li>만 18세 미만 가입 차단에 따라, 처리자는 원칙적으로 <strong>아동(만 14세 미만)의 개인정보를 처리하지 않습니다.</strong></li>
+      <li>만 14세 미만 아동의 개인정보를 처리해야 하는 예외적 상황이 생기는 경우에는 「개인정보 보호법」 제22조의2에 따라 <strong>법정대리인의 동의</strong>를 받고, 법정대리인이 동의하였는지 확인합니다.</li>
+      <li>처리자는 청소년에게 개인정보 처리에 관한 사항을 고지할 때 <strong>이해하기 쉬운 양식과 명확하고 알기 쉬운 언어</strong>를 사용합니다.</li>
+      <li>법정대리인이 동의를 철회하거나 삭제를 요청하면 지체 없이 해당 아동의 개인정보를 파기합니다.</li>
+    </ol>
+    <a class="backtop" href="#top">↑ 목차로</a>
+  </section>
+
+  <section class="art" id="p11">
+    <h2>11. 개인정보의 안전성 확보 조치</h2>
+    <p>처리자는 「개인정보 보호법」 제29조에 따라 다음 조치를 이행합니다.</p>
+    <ol class="legal">
+      <li><strong>관리적 조치</strong>: 내부 관리계획 수립, 개인정보 취급자 최소화 및 정기 교육</li>
+      <li><strong>기술적 조치</strong>: 비밀번호 단방향 암호화, 전송 구간 암호화(HTTPS/TLS), 접근 권한 최소화, 접속 기록 보관 및 위조·변조 방지, 백업, 서버 측 권한 검증(포인트 원장은 서버에서만 변경)</li>
+      <li><strong>물리적 조치</strong>: 서버·단말기 접근 통제 (클라우드 사용 시 해당 사업자의 통제 조치 포함)</li>
+    </ol>
+    <a class="backtop" href="#top">↑ 목차로</a>
+  </section>
+
+  <section class="art" id="p12">
+    <h2>12. 개인정보 보호책임자 및 문의처</h2>
+    <div class="tbl">
+      <table class="resp">
+        <thead><tr><th>구분</th><th>내용</th></tr></thead>
+        <tbody>
+          <tr><td data-label="구분">개인정보 보호책임자</td><td data-label="내용"><span class="tbd">확인 필요</span> (직책: <span class="tbd">확인 필요</span>)</td></tr>
+          <tr><td data-label="구분">문의처</td><td data-label="내용"><a href="mailto:meai20011111@gmail.com">meai20011111@gmail.com</a> / 전화 <span class="tbd">확인 필요</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>이용자는 서비스 이용 중 발생한 모든 개인정보 보호 관련 문의·불만·피해 구제를 위 문의처로 요청할 수 있으며, 처리자는 지체 없이 답변·처리합니다.</p>
+    <a class="backtop" href="#top">↑ 목차로</a>
+  </section>
+
+  <section class="art" id="p13">
+    <h2>13. 권익침해 구제 방법</h2>
+    <p>이용자는 개인정보 침해에 관한 상담이 필요한 경우 아래 기관에 문의할 수 있습니다.</p>
+    <div class="tbl">
+      <table class="resp">
+        <thead><tr><th>기관</th><th>역할</th><th>연락처</th></tr></thead>
+        <tbody>
+          <tr><td data-label="기관">개인정보침해 신고센터 (한국인터넷진흥원)</td><td data-label="역할">개인정보 침해 신고·상담</td><td data-label="연락처">국번 없이 118 / privacy.kisa.or.kr</td></tr>
+          <tr><td data-label="기관">개인정보 분쟁조정위원회</td><td data-label="역할">분쟁 조정</td><td data-label="연락처">1833-6972 / www.kopico.go.kr</td></tr>
+          <tr><td data-label="기관">대검찰청 사이버수사과</td><td data-label="역할">형사 사건</td><td data-label="연락처">1301 / www.spo.go.kr</td></tr>
+          <tr><td data-label="기관">경찰청 사이버수사국</td><td data-label="역할">형사 사건</td><td data-label="연락처">국번 없이 182 / ecrm.police.go.kr</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <a class="backtop" href="#top">↑ 목차로</a>
+  </section>
+
+  <section class="art" id="p14">
+    <h2>14. 고지의 의무</h2>
+    <ol class="legal">
+      <li>이 방침은 <strong>2026년 12월 18일</strong>부터 적용됩니다.</li>
+      <li>내용의 추가·삭제·수정이 있는 경우 <strong>시행 7일 전</strong>에 앱 공지사항 또는 서비스 화면을 통해 고지합니다. 다만 이용자 권리에 중대한 변경(수집 항목 추가, 제3자 제공 확대 등)이 있는 경우에는 <strong>최소 30일 전</strong>에 고지하고, 필요한 경우 다시 동의를 받습니다.</li>
+      <li>이전 버전의 방침은 문의처(<a href="mailto:meai20011111@gmail.com">meai20011111@gmail.com</a>)로 요청하면 확인할 수 있습니다.</li>
+    </ol>
+    <a class="backtop" href="#top">↑ 목차로</a>
+  </section>
+
+  <hr class="div">
+
+  <section class="art en" id="en" lang="en">
+    <p class="eyebrow">Privacy Policy · English</p>
+    <h2>Privacy Policy (English)</h2>
+    <p class="lang-note">This English version is provided for convenience. If there is any discrepancy between the Korean and English versions, the Korean version prevails.</p>
+    <ul class="doc-meta">
+      <li><strong>Effective date</strong> December 18, 2026</li>
+      <li><strong>Last updated</strong> December 18, 2026</li>
+      <li><strong>Applies to</strong> Yori Han Cut app (com.yorihancut.app)</li>
+    </ul>
+    <p class="tbd-guide">Items marked <span class="tbd">확인 필요</span> (to be confirmed) are placeholders that must be filled in with the actual details before publishing the store listing.</p>
+
+    <p><strong>Yori Han Cut</strong> (the “Service”) is operated by the Yori Han Cut operator (the “Controller”; legal name and business registration <span class="tbd">확인 필요</span>). The Controller protects users’ personal information in accordance with the Personal Information Protection Act of the Republic of Korea and other applicable laws, and adopts this Privacy Policy.</p>
+
+    <h3>1. Purposes of Processing</h3>
+    <p>The Controller processes personal information for the following purposes only:</p>
+    <ol class="legal">
+      <li><strong>Account management</strong>: sign-up, sign-in, verification, abuse prevention, account deletion, <strong>linking a Kakao or Google account and restoring records and points after a device change or reinstall</strong></li>
+      <li><strong>Core features</strong>: meal photo verification, streak (consecutive verification) counting, one-line notes, recipes, home-cooking savings calculator, shareable recipe cards</li>
+      <li><strong>Fraud and duplicate verification prevention</strong>: detecting reused or copied photos and abnormal point accrual</li>
+      <li><strong>Points and rewards</strong>: accruing points for ad views and in-app activities, processing <strong>Naver Pay point</strong> redemption and payment records</li>
+      <li><strong>Advertising and measurement</strong>: serving personalized and non-personalized ads, measuring impressions and clicks, preventing invalid traffic</li>
+      <li><strong>Service improvement</strong>: usage analytics, error diagnosis, feature improvement</li>
+      <li><strong>Notices and support</strong>: announcements, policy changes, responding to inquiries</li>
+      <li><strong>Shopping list and affiliate links</strong>: providing ingredient lists for suggested recipes, linking to <strong>Coupang Partners</strong> affiliate pages, and confirming purchase records</li>
+      <li><strong>Paid subscription management</strong>: checking the status of the KRW 1,900 monthly subscription (sign-up, renewal, cancellation) and applying its benefits (ad removal, doubled stamps)</li>
+    </ol>
+
+    <h3>2. Personal Information Collected and How It Is Collected</h3>
+    <div class="tbl">
+      <table class="resp">
+        <thead><tr><th>Category</th><th>Items</th><th>When / How</th></tr></thead>
+        <tbody>
+          <tr>
+            <td data-label="Category"><strong>Required — Account</strong></td>
+            <td data-label="Items"><strong>Social login identifier</strong> (Kakao <strong>user number</strong>, <strong>Google account ID (sub)</strong>), <strong>profile information (nickname, profile picture)</strong> within the consented scope, <strong>email address</strong> where consented, service nickname, date of birth (for age verification), <strong>device anonymous identifier</strong> (used before login and linked to the social account at log-in)</td>
+            <td data-label="When / How">Received through the <strong>Kakao/Google consent screen</strong> or entered by the user during onboarding</td>
+          </tr>
+          <tr>
+            <td data-label="Category"><strong>Required — Social linkage</strong></td>
+            <td data-label="Items">Social login method (Kakao/Google), linkage time, linkage status (linked/unlinked)</td>
+            <td data-label="When / How">Generated automatically at social log-in or unlinking</td>
+          </tr>
+          <tr>
+            <td data-label="Category"><strong>Required — Service use</strong></td>
+            <td data-label="Items">Meal verification photos (<strong>stored on the user’s device</strong>), verification timestamps, one-line notes, recipes, <strong>ingredient lists</strong>, streaks, recipe choices, point accrual and redemption history</td>
+            <td data-label="When / How">Generated when the user takes/saves photos and uses features</td>
+          </tr>
+          <tr>
+            <td data-label="Category"><strong>Required — Abuse prevention</strong></td>
+            <td data-label="Items"><strong>Perceptual hash (pHash) of photos</strong>, <strong>photo capture time</strong>, <strong>AI food verdict (is-food, dish name, confidence)</strong>, device information (model, OS version, app version), IP address, access logs, abnormal accrual records</td>
+            <td data-label="When / How">Generated automatically during use</td>
+          </tr>
+          <tr>
+            <td data-label="Category"><strong>Optional — Advertising</strong></td>
+            <td data-label="Items">Advertising identifier (Android Advertising ID / iOS IDFA), ad impression and click records</td>
+            <td data-label="When / How">Collected automatically by the ad SDK. On iOS, only with App Tracking Transparency (ATT) permission</td>
+          </tr>
+          <tr>
+            <td data-label="Category"><strong>Optional — Rewards</strong></td>
+            <td data-label="Items">Naver account linkage identifier, points granted, payment date and status</td>
+            <td data-label="When / How">Provided or linked when requesting a Naver Pay point exchange</td>
+          </tr>
+          <tr>
+            <td data-label="Category"><strong>Optional — Inquiries</strong></td>
+            <td data-label="Items">Email address, inquiry content</td>
+            <td data-label="When / How">Provided when contacting support</td>
+          </tr>
+          <tr>
+            <td data-label="Category"><strong>Optional — Subscription</strong></td>
+            <td data-label="Items">Subscription product, status (active, renewed, cancelled), store receipt identifier</td>
+            <td data-label="When / How">Collected when verifying a receipt after an in-app purchase. <strong>We do not collect card numbers or other payment credentials</strong> (handled by the store)</td>
+          </tr>
+          <tr>
+            <td data-label="Category"><strong>Optional — Shopping links</strong></td>
+            <td data-label="Items">Affiliate link click time and link identifier (Coupang Partners tracking value), purchase records (as aggregated and provided by the partner)</td>
+            <td data-label="When / How">When the user taps a shopping-list link, the app opens a URL carrying affiliate parameters</td>
+          </tr>
+          <tr>
+            <td data-label="Category"><strong>Optional — Earn more (offerwall)</strong></td>
+            <td data-label="Items">Offer participation records (time, completion), advertising identifier, device information</td>
+            <td data-label="When / How">Collected through the offerwall SDK</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p><strong>Not collected</strong>: <strong>photos already stored in the device photo library</strong> (the Service does not request photo-library access), location data, contacts, call and SMS records, health or medical data, resident registration number, bank account details, <strong>card numbers or other payment credentials</strong>, <strong>social account passwords</strong>, and <strong>information not requested at social login</strong> (friend lists, contacts, posts, calendars, etc.). The Controller collects only the minimum information necessary to provide the Service.</p>
+    <p class="note">Email/password accounts are not part of the first release. The first-release sign-in methods are Kakao and Google social login. If email/password login is added later, a password row (stored one-way encrypted) will be added to this table and to Section 2-3.</p>
+
+    <h3>2-1. Photos and AI Verification</h3>
+    <ol class="legal">
+      <li><strong>Capture method</strong>: Only photos <strong>taken with the in-app camera at the moment of verification</strong> are accepted. There is no way to pick an existing photo from the library, and the Service does not request photo-library permission for that purpose.</li>
+      <li><strong>Where originals are stored</strong>: <strong>Original photos are stored only on the user’s device.</strong> The Controller’s server does not store original photos. For verification, a photo is <strong>transmitted temporarily</strong> to the server and <strong>destroyed without delay</strong> once the verdict is produced.</li>
+      <li><strong>What the server stores</strong>: Instead of the original photo, the server stores only the <strong>perceptual hash (pHash)</strong>, the <strong>capture time</strong>, and the <strong>AI verdict</strong>. A pHash cannot be reversed into the original image and is used solely to detect reuse of the same photo.</li>
+      <li><strong>AI verification</strong>: To determine whether a photo shows food, the Service uses <strong>Google LLC’s Gemini API (paid tier)</strong>. The paid tier does <strong>not</strong> use submitted photos or responses to improve Google’s products or train models, and processes them under Google’s Data Processing Addendum (DPA). Google retains only abuse-detection logs for a limited period.</li>
+      <li><strong>Possible faces</strong>: A meal photo may include the user’s or another person’s face. The Controller uses such photos <strong>only to verify the meal and to let the user review their own records</strong>, and never for <strong>ad targeting, profiling, or sale to third parties.</strong></li>
+      <li><strong>No recovery</strong>: Because originals are not kept on the server, <strong>deleting a photo on the device or deleting the app means the photo cannot be recovered.</strong> The record (dish name, note, recipe, points) remains in the account.</li>
+    </ol>
+
+    <h3>2-2. Consent (Onboarding)</h3>
+    <ol class="legal">
+      <li>On first launch, the Service runs <strong>onboarding</strong>: (1) service introduction, (2) nickname and date of birth, (3) <strong>consent to the Terms of Service and this Privacy Policy</strong>.</li>
+      <li>Consent is collected <strong>separately for required and optional items</strong>. Without consent to the required items (Terms of Service, collection and use of personal information, <strong>confirmation of age 18 or over</strong>), sign-up cannot proceed. Declining the <strong>optional items (marketing or notification consent)</strong> does not restrict any feature.</li>
+      <li><strong>If the date of birth shows the user is under 18, sign-up does not proceed and the user is notified.</strong> (Section 10)</li>
+      <li>Notification permission is not requested during onboarding; it is requested <strong>after the first verification, when it is needed</strong>. Declining it does not affect point accrual or redemption.</li>
+    </ol>
+
+    <h3>2-3. Social Login (Kakao and Google)</h3>
+    <ol class="legal">
+      <li><strong>Login methods</strong>: The Service uses <strong>Kakao Corp. (Kakao Login)</strong> and <strong>Google LLC (Sign in with Google)</strong>. Authentication takes place on each provider’s login screen; <strong>the Controller never receives the social account password.</strong></li>
+      <li><strong>What is received</strong>
+        <ul class="legal">
+          <li><strong>Kakao</strong>: <strong>user number</strong> (app-specific identifier), and, where consented, <strong>nickname, profile picture, and the Kakao account email</strong> (the email consent item is available only after Kakao <strong>Biz App</strong> approval).</li>
+          <li><strong>Google</strong>: <strong>account ID (sub)</strong>, <strong>email address</strong>, and <strong>name/profile picture</strong> within the consented scope.</li>
+          <li>These items are used only to <strong>identify the signed-in account</strong> and to <strong>restore records, streaks, and points when the user changes devices or reinstalls the app</strong>.</li>
+        </ul>
+      </li>
+      <li><strong>Consent scope and refusal</strong>: Profile and email may be <strong>optional</strong> consent items on the provider’s consent screen. The user can log in without consenting to them; in that case the service nickname is entered directly in the app. <strong>Declining optional items does not affect point accrual or redemption.</strong></li>
+      <li><strong>Token handling</strong>: Access tokens issued by the social platform are used <strong>only for server-side login verification</strong> and are exchanged for a service session token; <strong>they are not stored</strong> as a matter of principle (only the minimum necessary items are stored, encrypted, where retention is required).</li>
+      <li><strong>Unlinking</strong>: Users can unlink at any time in KakaoTalk <strong>[More → Settings → Kakao Account → Account Use → Connected services]</strong> or in their Google Account <strong>[Security → Third-party apps &amp; services]</strong>. Unlinking signs the user out of the Service; <strong>to delete the account, the user must also use [Settings → Account → Delete Account] in the app</strong> (Section 8).</li>
+      <li><strong>Not third-party provision</strong>: Social login is a flow in which the user authenticates directly with Kakao or Google and the Controller receives the result. The Controller <strong>does not provide the user’s verification records, points, or photos to Kakao or Google.</strong></li>
+    </ol>
+
+    <h3>3. Retention and Use Period</h3>
+    <div class="tbl">
+      <table class="resp">
+        <thead><tr><th>Item</th><th>Retention period</th></tr></thead>
+        <tbody>
+          <tr><td data-label="Item">Account information (social identifier, email, profile, nickname)</td><td data-label="Retention period">Until <strong>account deletion or unlinking from the social account</strong> (destroyed immediately or within 30 days; the user is notified)</td></tr>
+          <tr><td data-label="Item"><strong>Social login linkage data</strong> (Kakao user number, Google account ID, linkage time and status)</td><td data-label="Retention period">Until <strong>account deletion or unlinking</strong> — deleted from the server (D1) on deletion, with an unlink request sent to Kakao/Google</td></tr>
+          <tr><td data-label="Item">Verification records, notes, recipes, streaks</td><td data-label="Retention period">Until account deletion (deleted immediately when the user deletes them individually)</td></tr>
+          <tr><td data-label="Item"><strong>Original meal photos</strong></td><td data-label="Retention period"><strong>Not retained by the Controller</strong> — stored only on the user’s device; destroyed immediately when deleted on the device</td></tr>
+          <tr><td data-label="Item"><strong>Photo pHash</strong></td><td data-label="Retention period">Until account deletion (the separate retention period after deletion for re-signup abuse prevention is <span class="tbd">확인 필요</span>)</td></tr>
+          <tr><td data-label="Item"><strong>AI verification request/response logs</strong></td><td data-label="Retention period"><strong>30 days</strong> (error response, abuse detection)</td></tr>
+          <tr><td data-label="Item">Point accrual and reward payment records</td><td data-label="Retention period"><strong>5 years</strong> after payment (records of payment and supply of goods under the Korean Act on Consumer Protection in Electronic Commerce)</td></tr>
+          <tr><td data-label="Item">Records sent to the reward payment processor (e.g., Naver account linkage identifier)</td><td data-label="Retention period">1 year after payment (dispute response)</td></tr>
+          <tr><td data-label="Item">Contract, withdrawal, complaint records</td><td data-label="Retention period"><strong>3 years</strong></td></tr>
+          <tr><td data-label="Item">Advertising records</td><td data-label="Retention period"><strong>6 months</strong></td></tr>
+          <tr><td data-label="Item">Access logs and IP addresses</td><td data-label="Retention period"><strong>3 months</strong></td></tr>
+          <tr><td data-label="Item">Abuse records</td><td data-label="Retention period"><strong>1 year</strong></td></tr>
+          <tr><td data-label="Item"><strong>Subscription payment and cancellation records</strong></td><td data-label="Retention period"><strong>5 years</strong></td></tr>
+          <tr><td data-label="Item"><strong>Offerwall participation and point payment records</strong></td><td data-label="Retention period"><strong>5 years</strong> after payment</td></tr>
+          <tr><td data-label="Item"><strong>Affiliate link click records</strong></td><td data-label="Retention period"><strong>1 year</strong> (affiliate settlement and dispute response)</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>4. Provision to Third Parties</h3>
+    <p>The Controller does not provide personal information to third parties in principle. Personal information is provided only in the following cases, after prior notice and separate consent regarding the recipient, purpose, items, and retention period.</p>
+    <div class="tbl">
+      <table class="resp">
+        <thead><tr><th>Recipient</th><th>Purpose</th><th>Items</th><th>Retention</th></tr></thead>
+        <tbody>
+          <tr><td data-label="Recipient"><strong>Naver Financial Corp.</strong> — issuance and payment of Naver Pay points</td><td data-label="Purpose">Granting Naver Pay points for ad participation</td><td data-label="Items">User identifier, linked Naver account identifier, points granted</td><td data-label="Retention">Per the recipient’s policy</td></tr>
+          <tr><td data-label="Recipient"><strong>Coupang Corp.</strong> — Coupang Partners</td><td data-label="Purpose">Connecting users to product purchases through shopping-list affiliate links and aggregating results</td><td data-label="Items">Affiliate identifier transmitted on click, purchase and settlement information (processed by the partner)</td><td data-label="Retention">Per the partner’s policy</td></tr>
+          <tr><td data-label="Recipient">Law enforcement</td><td data-label="Purpose">Requests under applicable law</td><td data-label="Items">As prescribed by law</td><td data-label="Retention">As prescribed by law</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">Ad serving and reward payment processing by Adpopcorn are treated as <strong>outsourcing</strong> under Section 5, not as provision to a third party. If the actual contract structure constitutes provision, these entries move to this table. <strong>Social login is not provision to a third party.</strong> With Kakao and Google login the user authenticates directly with the provider and the Controller receives the result (identifier and consented items); the Controller does not provide the user’s records, points, or verification history to Kakao or Google (Section 2-3, item 6).</p>
+
+    <h3>5. Outsourcing of Processing</h3>
+    <div class="tbl">
+      <table class="resp">
+        <thead><tr><th>Processor</th><th>Work outsourced</th><th>Data processed</th></tr></thead>
+        <tbody>
+          <tr><td data-label="Processor"><strong>Cloudflare, Inc.</strong></td><td data-label="Work outsourced">Server (Workers) and database (D1) operation, access log processing</td><td data-label="Data processed">Account information, verification records, pHash, verdicts, device and access information</td></tr>
+          <tr><td data-label="Processor"><strong>Google LLC (Gemini API)</strong></td><td data-label="Work outsourced">Food photo verification</td><td data-label="Data processed">Photo temporarily transmitted for verification, verdict</td></tr>
+          <tr><td data-label="Processor"><strong>Adpopcorn</strong> (Korea)</td><td data-label="Work outsourced">Rewarded ad serving, measurement, invalid-participation checks, Naver Pay point payment processing</td><td data-label="Data processed">User identifier (USN), ad participation records, payment request details</td></tr>
+          <tr><td data-label="Processor"><strong>Google LLC (AdMob)</strong></td><td data-label="Work outsourced">Banner and interstitial (non-rewarded) ad serving and measurement</td><td data-label="Data processed">Advertising identifier, IP address, device information, impression and click records</td></tr>
+          <tr><td data-label="Processor"><strong>TNK Factory</strong> (if adopted)</td><td data-label="Work outsourced">Serving the “Earn more” offerwall, verifying participation, processing rewards</td><td data-label="Data processed">Participation identifier, offer completion records, device and advertising identifiers</td></tr>
+          <tr><td data-label="Processor"><strong>Apple Inc. / Google LLC</strong> (stores)</td><td data-label="Work outsourced">Processing subscription payments, issuing receipts, managing subscriptions</td><td data-label="Data processed">Subscription product, payment and cancellation information (payment credentials remain with the store)</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note"><strong>The social login providers (Kakao and Google) are not processors acting for the Controller.</strong> Authentication is handled by each provider under its own privacy policy, and the Controller receives only the authentication result.</p>
+
+    <h3>6. Cross-Border Transfer</h3>
+    <p>The Service transfers personal information abroad or entrusts processing to overseas providers as follows (Article 28-8 of the Personal Information Protection Act).</p>
+    <div class="tbl">
+      <table class="resp">
+        <thead><tr><th>Recipient</th><th>Country</th><th>Items</th><th>Purpose</th><th>Method and timing</th><th>Retention</th></tr></thead>
+        <tbody>
+          <tr><td data-label="Recipient"><strong>Google LLC</strong> (AdMob)</td><td data-label="Country">USA</td><td data-label="Items">Advertising identifier, IP address, device information, impression and click records</td><td data-label="Purpose">Non-rewarded ad serving, measurement, invalid-traffic prevention</td><td data-label="Method and timing">Transmitted over the network when the app runs and ads are shown</td><td data-label="Retention">Per the recipient’s policy</td></tr>
+          <tr><td data-label="Recipient"><strong>Cloudflare, Inc.</strong> (Workers·D1)</td><td data-label="Country">USA (headquarters) — data may pass through its global edge network. D1 storage region <span class="tbd">확인 필요</span></td><td data-label="Items">Account information, verification records, pHash, capture time, verdicts, device and access information</td><td data-label="Purpose">Server and database operation, duplicate verification checks, service provision</td><td data-label="Method and timing">Sent via API calls at sign-up, verification, and record saving</td><td data-label="Retention">Until account deletion, etc. (Section 3)</td></tr>
+          <tr><td data-label="Recipient"><strong>Google LLC</strong> (Gemini API)</td><td data-label="Country">USA</td><td data-label="Items">Meal photo transmitted for verification, verdict (is-food, dish name, confidence)</td><td data-label="Purpose">Determining whether a photo shows food</td><td data-label="Method and timing">Sent via API call during verification; original destroyed after the verdict</td><td data-label="Retention">Immediately after processing (original); abuse logs per Google policy</td></tr>
+          <tr><td data-label="Recipient"><strong>Google LLC</strong> (Sign in with Google)</td><td data-label="Country">USA</td><td data-label="Items">Login request information (app identifier, device and access information); in return, the account ID, email, name, and profile picture within the consented scope</td><td data-label="Purpose">Social login authentication and account identification</td><td data-label="Method and timing">Sent and received through the Google sign-in screen at login</td><td data-label="Retention">Until account deletion or unlinking</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note"><strong>Kakao login is not a cross-border transfer</strong> — Kakao Corp. (Korea) handles authentication, and processing after that follows Kakao’s privacy policy.</p>
+    <ol class="legal">
+      <li>Users may <strong>refuse</strong> cross-border transfer.</li>
+      <li>However, <strong>photo verification (Gemini) and server operation (Cloudflare) are core to the Service</strong>; refusing these transfers means <strong>meal verification and record saving cannot be used.</strong></li>
+      <li>If the <strong>advertising identifier transfer (AdMob)</strong> is refused, personalized ads are not shown and <strong>non-personalized ads</strong> are displayed instead; <strong>point accrual remains available.</strong></li>
+      <li><strong>If the cross-border transfer for Google login is refused, Google login cannot be used.</strong> The user can still use <strong>Kakao login</strong> or <strong>use the Service without logging in (device anonymous)</strong>, but <strong>records and points will not be restored after a device change or reinstall.</strong></li>
+      <li>To refuse a cross-border transfer, contact <a href="mailto:meai20011111@gmail.com">meai20011111@gmail.com</a>, or turn off personalized ads in the app settings.</li>
+    </ol>
+    <p class="note"><strong>In-app purchases and affiliate links</strong>: Subscription payments are processed by the <strong>Apple/Google stores</strong>; the Controller receives only the <strong>receipt and subscription status</strong>, not payment credentials. Tapping a shopping-list link takes the user to <strong>Coupang Corp.</strong>, from which point Coupang’s privacy policy applies.</p>
+
+    <h3>7. Automatic Collection (Advertising Identifier, Cookies) and How to Opt Out</h3>
+    <ol class="legal">
+      <li>The Controller uses the advertising identifier (Android Advertising ID, iOS IDFA) and similar technologies for ad serving and measurement.</li>
+      <li><strong>How to opt out or reset</strong>
+        <ul class="legal">
+          <li><strong>Android</strong>: Settings → Google → All services → Ads → “Delete advertising ID” or “Reset advertising ID”</li>
+          <li><strong>iOS</strong>: Settings → Privacy &amp; Security → Tracking → turn off “Allow Apps to Request to Track” (can be set per app)</li>
+          <li>The app’s settings screen also lets users turn off personalized ads.</li>
+        </ul>
+      </li>
+      <li>If you opt out, personalized ads are not shown, but <strong>non-personalized ads may still be displayed.</strong> Point accrual and redemption remain the same.</li>
+      <li>The “Earn more” offerwall and interstitial ads use the same advertising identifier. Offerwall participation is checked only through participation records and is not used for any purpose other than points.</li>
+    </ol>
+
+    <h3>8. User and Guardian Rights</h3>
+    <ol class="legal">
+      <li>Users may request <strong>access, correction, deletion, or suspension of processing</strong> at any time.</li>
+      <li><strong>How to exercise</strong>: in-app [Settings → Account → Personal Information], or by email to <a href="mailto:meai20011111@gmail.com">meai20011111@gmail.com</a>. The Controller takes action <strong>within 10 days</strong> after verifying identity.</li>
+      <li><strong>Account deletion</strong>: users can start deletion directly in <strong>[Settings → Account → Delete Account]</strong>. The flow is (1) <strong>notice that balance and records will be deleted together</strong>, (2) confirmation (identity verification where needed), (3) completion. Users can also request deletion through the <a href="account-deletion.html">account deletion request page</a> on this site without installing the app. On deletion the Controller:
+        <ul class="legal">
+          <li>(a) <strong>deletes account information and social login linkage data stored on the server (Cloudflare D1)</strong> — Kakao user number, Google account ID, linkage time and status, profile and email;</li>
+          <li>(b) <strong>requests unlinking from the social platform</strong> (Kakao <strong>unlink</strong>, Google <strong>account disconnection/token revocation</strong>); the Controller confirms the result, retries on failure, and informs the user;</li>
+          <li>(c) <strong>deletes data on the device (including photos) and the login state.</strong></li>
+        </ul>
+        Account-linked personal information (including records, notes, pHash, and verdicts) is destroyed as well, except items that must be retained by law (Section 9).</li>
+      <li><strong>Logging out vs. deleting the account</strong>: logging out only clears the login state on the device, and <strong>the server-side account, records, and points remain</strong>. Records and points are deleted only through <strong>account deletion</strong>. Signing in with a different social account shows <strong>only that account’s data</strong>; records and points do not merge across accounts.</li>
+      <li><strong>Photo deletion</strong>: originals are on the user’s device; deleting a photo in the record screen removes it from the device, and the related verdict and pHash are deleted on the server.</li>
+      <li>Withdrawal of consent does not affect processing based on consent given before withdrawal.</li>
+      <li>A legal guardian may exercise the rights of a minor under 18 years of age on the minor’s behalf.</li>
+    </ol>
+
+    <h3>9. Destruction Procedure and Method</h3>
+    <ol class="legal">
+      <li>Records subject to destruction are selected and destroyed with the approval of the privacy officer.</li>
+      <li>Electronic files are deleted permanently in a non-recoverable manner; paper documents are shredded or incinerated.</li>
+      <li>Photos uploaded temporarily for AI verification are destroyed immediately without server retention.</li>
+      <li><strong>Social login linkage data</strong> is deleted from the server (D1) on account deletion, and an <strong>unlink request</strong> is sent to Kakao/Google and confirmed. If only unlinking is requested, the Service’s login-linkage information is also deleted without delay.</li>
+      <li>Information that must be retained under other laws is stored <strong>separately</strong> for that period and is not used for any other purpose.</li>
+    </ol>
+
+    <h3>10. Sign-up Age; Children and Teenagers</h3>
+    <p class="note"><strong>Sign-up age: 18 or over.</strong> The Service uses the <strong>Gemini Developer API</strong> for AI verification. Its Additional Terms require users of the API to be <strong>18 or older</strong> and prohibit using the API in an app directed towards, or likely to be accessed by, individuals under 18. The Service therefore <strong>does not allow anyone under 18 to sign up.</strong></p>
+    <ol class="legal">
+      <li>The Controller <strong>does not allow anyone under 18 years of age to sign up.</strong> Date of birth is entered during onboarding, and a user identified as under 18 cannot proceed and is notified.</li>
+      <li>Because sign-up under 18 is blocked, the Controller in principle <strong>does not process the personal information of children (under 14).</strong></li>
+      <li>In the exceptional case where personal information of a child under 14 must be processed, the Controller obtains <strong>consent from the legal guardian</strong> and verifies that consent, as required by Article 22-2 of the Personal Information Protection Act.</li>
+      <li>Notices given to teenagers use easy-to-understand forms and plain language.</li>
+      <li>If a guardian withdraws consent or requests deletion, the child’s personal information is destroyed without delay.</li>
+    </ol>
+
+    <h3>11. Security Measures</h3>
+    <ol class="legal">
+      <li><strong>Administrative</strong>: internal management plan, minimal handling staff, regular training</li>
+      <li><strong>Technical</strong>: one-way password encryption, encryption in transit (HTTPS/TLS), least-privilege access, tamper-resistant access logs, backups, server-side authority checks (point ledger can only be changed on the server)</li>
+      <li><strong>Physical</strong>: access control to servers and devices (including the measures of the cloud provider, where used)</li>
+    </ol>
+
+    <h3>12. Privacy Officer and Contact</h3>
+    <div class="tbl">
+      <table class="resp">
+        <thead><tr><th>Item</th><th>Detail</th></tr></thead>
+        <tbody>
+          <tr><td data-label="Item">Privacy Officer</td><td data-label="Detail"><span class="tbd">확인 필요</span> (Title: <span class="tbd">확인 필요</span>)</td></tr>
+          <tr><td data-label="Item">Contact</td><td data-label="Detail"><a href="mailto:meai20011111@gmail.com">meai20011111@gmail.com</a> / Phone <span class="tbd">확인 필요</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>13. Remedies</h3>
+    <div class="tbl">
+      <table class="resp">
+        <thead><tr><th>Organization</th><th>Role</th><th>Contact</th></tr></thead>
+        <tbody>
+          <tr><td data-label="Organization">Personal Information Infringement Report Center (KISA)</td><td data-label="Role">Reports and counseling</td><td data-label="Contact">118 (within Korea) / privacy.kisa.or.kr</td></tr>
+          <tr><td data-label="Organization">Personal Information Dispute Mediation Committee</td><td data-label="Role">Mediation</td><td data-label="Contact">1833-6972 / www.kopico.go.kr</td></tr>
+          <tr><td data-label="Organization">Supreme Prosecutors’ Office Cyber Investigation</td><td data-label="Role">Criminal cases</td><td data-label="Contact">1301 / www.spo.go.kr</td></tr>
+          <tr><td data-label="Organization">Korean National Police Agency Cyber Bureau</td><td data-label="Role">Criminal cases</td><td data-label="Contact">182 (within Korea) / ecrm.police.go.kr</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>14. Changes to This Policy</h3>
+    <ol class="legal">
+      <li>This Policy takes effect on <strong>December 18, 2026</strong>.</li>
+      <li>Changes are announced <strong>7 days</strong> before taking effect. For material changes affecting user rights (new data categories, expanded third-party provision), the Controller announces <strong>at least 30 days</strong> in advance and obtains consent again where required.</li>
+      <li>Previous versions are available upon request at <a href="mailto:meai20011111@gmail.com">meai20011111@gmail.com</a>.</li>
+    </ol>
+    <a class="backtop" href="#top">↑ Back to top / 목차로</a>
+  </section>
+</article>
+</main>
+
+<footer class="site">
+  <div class="wrap foot">
+    <span>© 2026 요리한컷 (Yori Han Cut) · 개인정보처리방침</span>
+    <span><a href="index.html">안내</a> · <a href="terms.html">이용약관</a> · <a href="mailto:meai20011111@gmail.com">meai20011111@gmail.com</a></span>
+  </div>
+</footer>
+</body>
+</html>
