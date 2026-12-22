@@ -216,7 +216,7 @@ footer.site a:hover{color:var(--accent-dark);text-decoration:underline}
   <section class="art" id="t6">
     <h2>제6조 (요리 인증과 AI 판독)</h2>
     <ol class="legal">
-      <li><strong>촬영 방식</strong>: 요리 인증은 <strong>당일(한국시간 기준 같은 날)에 앱 내 카메라로 그 자리에서 촬영한 사진</strong>만 인정됩니다. 사진첩(갤러리)에서 기존 사진을 선택하는 기능은 제공하지 않으며, 서비스는 사진첩 접근 권한을 요청하지 않습니다.</li>
+      <li><strong>촬영 방식</strong>: 요리 인증은 <strong>당일에 앱 내 카메라로 그 자리에서 촬영한 사진</strong>만 인정됩니다. 사진첩(갤러리)에서 기존 사진을 선택하는 기능은 제공하지 않으며, 서비스는 사진첩 접근 권한을 요청하지 않습니다.</li>
       <li><strong>인증 횟수</strong>: 성공한 인증은 <strong>하루 3회</strong>까지 가능합니다. 인증에 실패한 경우의 재촬영은 횟수에 포함되지 않습니다.</li>
       <li><strong>판독 절차</strong>: 인증 사진은 ① <strong>당일 촬영 여부(EXIF 촬영 시각·촬영 기기·해상도)</strong> 확인 ② <strong>지각적 해시값(pHash) 중복 검사</strong> ③ <strong>AI 음식 판독(Google LLC의 Gemini API 유료 티어, Gemini Flash 모델)</strong> 순서로 확인됩니다.</li>
       <li><strong>사진 저장</strong>: 촬영한 <strong>원본 사진은 이용자 기기에만 저장</strong>되며, 운영자의 서버에는 원본 사진을 저장하지 않습니다. 판독을 위해 사진이 서버로 <strong>일시 전송</strong>된 뒤 Gemini Flash 판독이 끝나면 서버에서 <strong>즉시 파기</strong>되며, 서버에는 <strong>pHash, 촬영 시각, 판독 결과</strong>만 저장됩니다.</li>
