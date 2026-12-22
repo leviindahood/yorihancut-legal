@@ -47,10 +47,12 @@
 
 ## GitHub Pages 배포
 
-- 저장소: `leviindahood/yorihancut-legal` (Public), `main` 브랜치 `/ (root)` 배포.
+- 저장소: `leviindahood/yorihancut-legal` (Public). 소스는 **`gh-pages` 브랜치 `/ (root)`** (2026-12-23 `gh-pages` 브랜치를 push해 Pages 자동 활성화, `build_type: legacy`). `main`과 `gh-pages` 내용은 동일하게 유지합니다.
+- 수정 후 배포: `main`에 커밋·푸시한 뒤 `git push origin main:gh-pages`로 `gh-pages` 브랜치를 fast-forward push하면 Pages가 자동으로 다시 빌드합니다.
 - 배포 주소:
   - 안내: https://leviindahood.github.io/yorihancut-legal/
   - 개인정보처리방침: https://leviindahood.github.io/yorihancut-legal/privacy.html
   - 이용약관: https://leviindahood.github.io/yorihancut-legal/terms.html
   - 계정 삭제 요청: https://leviindahood.github.io/yorihancut-legal/account-deletion.html
-- 수정 방법: HTML 파일은 각각 `<style>` 을 포함한 단일 파일이며, 내부 링크는 모두 상대경로(`privacy.html`, `terms.html` 등)라 저장소 이름이나 도메인이 바뀌어도 동작합니다. `main`에 커밋·푸시하면 Pages가 자동으로 다시 배포합니다.
+- HTML 파일은 각각 `<style>` 을 포함한 단일 파일이며, 내부 링크는 모두 상대경로(`privacy.html`, `terms.html` 등)라 저장소 이름이나 도메인이 바뀌어도 동작합니다.
+- 참고: 연결된 GitHub App 토큰에는 Pages 설정 API 권한이 없어(`POST /repos/.../pages` → 403 `Resource not accessible by integration`) `gh api`로 설정하지 못했습니다. 대신 `gh-pages` 브랜치 push로 Pages가 자동 활성화되었습니다. 워크플로 파일(`.github/workflows`)은 App의 `workflows` 권한이 없어 push 거부됩니다.
